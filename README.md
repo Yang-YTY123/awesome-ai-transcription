@@ -118,6 +118,7 @@ Native apps for transcription on desktop and mobile.
 | [Aiko](https://sindresorhus.com/aiko) | macOS, iOS | Yes | On-device, by sindresorhus |
 | [Superwhisper](https://superwhisper.com) | macOS | Yes | Voice-to-text input, dictation replacement |
 | [Vibe](https://thewh1teagle.github.io/vibe/) | Windows, macOS, Linux | Yes | Open-source transcription app |
+| [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) | Windows | Yes | Open-source desktop app with Qwen3-ASR + faster-whisper, automatic setup and SRT export |
 
 ## Libraries & SDKs
 
